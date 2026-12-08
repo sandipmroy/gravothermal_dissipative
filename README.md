@@ -167,7 +167,7 @@ $$
 \exp\left(-\frac{w^2}{v^2}\right).
 $$
 
-Both models explicitly set $Q=0$ when $v<0.1w$ to avoid numerical issues.
+Both models explicitly set $\Lambda=0$ when $v<0.1w$ to avoid numerical issues.
 
 For model `3`:
 
