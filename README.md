@@ -150,7 +150,7 @@ The full tag includes the interaction parameters but **does not include the diss
 
 ### 4.2 Cooling Prescriptions
 
-`Simulator::dissipationRate(v, rho)` returns the dimensionless energy-loss rate per unit volume, $Q$, where $v$ is the local one-dimensional velocity dispersion and $\rho$ is the local dark matter density. The specific internal energy satisfies $u=3v^2/2$.
+`Simulator::dissipationRate(v, rho)` returns the dimensionless energy-loss rate per unit volume, $\Lambda$, where $v$ is the local one-dimensional (dimensionless) velocity dispersion and $\rho$ is the local dark matter density. The specific internal energy satisfies $u=3v^2/2$.
 
 For model `1`:
 
@@ -176,7 +176,7 @@ $$
 \mathcal{C}\left(\hat{\sigma}_{\rm diss},v/w\right).
 $$
 
-`totalCoolRateADMHeuristic()` constructs ${\Lambda}$ using four helper functions:
+`totalCoolRateADMHeuristic()` constructs $\mathcal{C}$ using four helper functions:
 
 * `PffHeuristic()`: free-free cooling.
 * `PrecombHeuristic()`: recombination cooling.
