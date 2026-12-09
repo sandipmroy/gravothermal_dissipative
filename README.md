@@ -192,7 +192,7 @@ During `performConductionStep()`, the cooling rate is combined with the conducti
 $$
 \frac{du_i}{dt}
 =-\frac{L_i-L_{i-1}}{M_i-M_{i-1}}
--\frac{Q_i}{\rho_i}.
+-\frac{\Lambda_i}{\rho_i}.
 $$
 
 The combined fractional energy-change rate determines the adaptive timestep:
